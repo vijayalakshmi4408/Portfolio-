@@ -102,13 +102,21 @@
   h1 em{font-style:italic;background:linear-gradient(90deg,var(--teal),#8ef0dd);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:600;}
   .hero-name{
     font-family:'Fraunces',serif;
-    font-size:clamp(26px,3.8vw,38px);
+    font-size:clamp(26px,3.8vw,42px);
     font-weight:800;
-    letter-spacing:0.08em;
+    letter-spacing:0.12em;
     text-transform:uppercase;
     color:var(--paper);
     margin-bottom:10px;
+    display:inline-block;
+    background:linear-gradient(90deg,#ffffff 0%, var(--teal) 45%, #8ef0dd 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    text-shadow:0 0 24px rgba(95,224,198,0.12);
   }
+  .hero-name span{display:inline-block;font-weight:900;}
+  .hero-tag{margin:-4px 0 16px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.3em;text-transform:uppercase;color:var(--muted);}
   .hero-sub{margin-top:24px;font-size:17.5px;color:var(--muted);max-width:580px;}
   .hero-inner{display:grid;grid-template-columns:1fr minmax(280px, 400px);gap:56px;align-items:center;}
   .hero-image{width:100%;max-width:400px;margin-left:auto;}
@@ -269,10 +277,11 @@
     <div class="hero-inner">
       <div>
         <div class="avatar-row reveal">
-          <div class="avatar"><img src="img.jpeg" alt="Bandaru Vijaya Lakshmi"></div>
+          <div class="avatar"><img src="./img.jpeg" alt="Bandaru Vijaya Lakshmi"></div>
           <div class="eyebrow">Open to Data Analyst roles</div>
         </div>
-        <div class="hero-name reveal">BANDARU VIJAYA LAKSHMI</div>
+        <div class="hero-name reveal">Bandaru <span>Vijaya Lakshmi</span></div>
+        <p class="hero-tag reveal">Data Analyst • Problem Solver • Curious Mind</p>
         <h1 class="reveal">Turning raw data into <em>decisions worth making.</em></h1>
         <p class="hero-sub reveal">Hi, I'm Bandaru Vijaya Lakshmi — a 4th‑year B.Tech CSE (Data Science) student at RVIT Autonomous College. I clean, model, and visualize data with Python, SQL, and Power BI, and I'm looking for my first analyst role.</p>
         <div class="hero-links reveal">
@@ -283,7 +292,7 @@
         </div>
       </div>
       <div class="hero-image reveal">
-        <img src="img.jpeg" alt="Bandaru Vijaya Lakshmi">
+        <img src="./img.jpeg" alt="Bandaru Vijaya Lakshmi">
       </div>
     </div>
 
